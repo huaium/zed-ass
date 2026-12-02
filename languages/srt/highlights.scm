@@ -2,6 +2,7 @@
 (timestamp) @number
 "-->" @operator
 (text_content) @string
+(comment) @comment
 [
   (italic_tag)
   (bold_tag)

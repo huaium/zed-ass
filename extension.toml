@@ -12,7 +12,7 @@ rev = "ea59446e7de5ec43bc31a719bdc942bd285d6e7e"
 
 [grammars.srt]
 repository = "https://github.com/notpeter/tree-sitter-srt"
-rev = "02d06e9c73820536eb4e216503a476a33e08e46e"
+rev = "e552046c3a5c3cbfa42deb496a3471af885767c6"
 
 [grammars.webvtt]
 repository = "https://github.com/notpeter/tree-sitter-webvtt"

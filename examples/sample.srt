@@ -12,3 +12,9 @@ This is a second line.
 {\i1}Italic{\i0} {\b1}Bold{\b0} {\u1}Underline{\u0} {\s1}Strike{\s0}
 {\c&HddbbAA&}{\fnArial Black}{\fs24}Styled text.
 <i></i>
+
+{\Standalone translator note.}
+
+3
+00:00:07,000 --> 00:00:09,000
+Hello {\Inline translator note.} again.
