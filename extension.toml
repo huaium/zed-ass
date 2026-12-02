@@ -1,11 +1,19 @@
 id = "ass"
-name = "ASS Subtitle"
-version = "0.1.0"
+name = "ASS Subtitles: SSA, SRT & WebVTT"
+version = "0.1.1"
 schema_version = 1
 authors = ["huaium <adamzhangme@gmail.com>"]
-description = "ASS/SSA syntax highlighting, column colors, bracket matching, and section navigation."
+description = "Subtitles ASS/SSA/SRT/WebVTT syntax highlighting, column colors, bracket matching, and section navigation."
 repository = "https://github.com/huaium/zed-ass"
 
 [grammars.ass]
 repository = "https://github.com/huaium/tree-sitter-ass"
 rev = "ea59446e7de5ec43bc31a719bdc942bd285d6e7e"
+
+[grammars.srt]
+repository = "https://github.com/notpeter/tree-sitter-srt"
+rev = "02d06e9c73820536eb4e216503a476a33e08e46e"
+
+[grammars.webvtt]
+repository = "https://github.com/notpeter/tree-sitter-webvtt"
+rev = "984851ba64b262847152f904adeaa3f0862922ff"

@@ -1,0 +1,11 @@
+name = "WebVTT"
+grammar = "webvtt"
+path_suffixes = ["vtt", "webvtt"]
+first_line_pattern = '^\x{FEFF}?WEBVTT([ \t]|$)'
+autoclose_before = ";:.,=}])>"
+brackets = [
+  { start = "<", end = ">", close = true, newline = false },
+  { start = "{", end = "}", close = true, newline = false },
+  { start = "[", end = "]", close = true, newline = false },
+  { start = "(", end = ")", close = true, newline = false },
+]
